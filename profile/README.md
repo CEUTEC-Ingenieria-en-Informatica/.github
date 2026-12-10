@@ -30,6 +30,8 @@ No seguimos el temario de ninguna clase. Aquí se aprende armando cosas.
 3. Tenés una idea de reto o de tema: usá "Proponer reto" o "Proponer curso".
 4. Querés corregirlo vos: hacé un fork, cambiá lo que haga falta y abrí un pull request. La guía completa está en [CONTRIBUTING](https://github.com/CEUTEC-Ingenieria-en-Informatica/.github/blob/main/CONTRIBUTING.md).
 
+Cuando tengás PRs aceptados en proyectos de otras personas, poné Honduras o tu ciudad en la ubicación de tu perfil de GitHub y aparecés en el [ranking de desarrolladores de Honduras](https://dio77799.github.io/top-github-users-honduras/). Si tu cuenta es nueva, buscate en [talento nuevo](https://dio77799.github.io/top-github-users-honduras/talento-nuevo.html).
+
 Antes de participar leé el [código de conducta](https://github.com/CEUTEC-Ingenieria-en-Informatica/.github/blob/main/CODE_OF_CONDUCT.md). Es corto.
 
 ## Sobre el logo
